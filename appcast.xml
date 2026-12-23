@@ -3,6 +3,36 @@
     <channel>
         <title>Ara</title>
         <item>
+            <title>0.1.2</title>
+            <pubDate>Wed, 23 Dec 2026 23:37:21 +0100</pubDate>
+            <sparkle:version>261223.2335</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Ara 0.1.2
+
+**New**
+- Choose how long before a meeting Ara rings: up to 6 times, from 1 to 120 minutes, in Settings.
+- The Timeline workshop's Start small now goes from a Task to a Rhythm, then a Goal.
+- Goal lists say what the priority is, in words.
+
+**Better**
+- Tips you haven't answered come back instead of vanishing.
+- The Diary star says what it does: it quotes the note in the Evening Check-out.
+- Spaces and Rhythms always show in the sidebar.
+- Each page remembers its own selected Task.
+
+**Fixed**
+- A crash in the Timeline after Remove everything in a narrow window.
+- The quick note is ready to type in as soon as it opens.
+- Long titles wrap in the Block time window.
+]]></description>
+            <enclosure url="https://github.com/braga-felipe/ara-releases/releases/download/v0.1.2-261223.2335/Ara-0.1.2-261223.2335.zip" length="26492785" type="application/octet-stream" sparkle:edSignature="5tm2oWsCgCBok90njqzF3iuAOJYQc59UtfzdM4rDpGMBkrVr9+tzXLd3eBAqOVldnbN5OmEnCY+yc7nPmBLNDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/braga-felipe/ara-releases/releases/download/v0.1.2-261223.2335/Ara261223.2335-261223.1854.delta" sparkle:deltaFrom="261223.1854" length="5471738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EfkLu3++YKE5IPUo9fbg15ftEMiWMASgIfoBkUaQLygv/Hhy5xAH6gcBZK+Y+3pvvAYzobCKYnPPdD/li31CBw=="/>
+                <enclosure url="https://github.com/braga-felipe/ara-releases/releases/download/v0.1.2-261223.2335/Ara261223.2335-261223.1848.delta" sparkle:deltaFrom="261223.1848" length="5465698" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wzaNQSzgt0oQzm6t5lXWUa2h1MxVlWV4v0NgUvqRtGqY7oCydvzEpOcTHiWQc0HGi/R1lhvZa8ufeZY5KzfpCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Wed, 23 Dec 2026 18:55:37 +0100</pubDate>
             <sparkle:version>261223.1854</sparkle:version>
