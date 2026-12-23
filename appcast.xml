@@ -3,6 +3,21 @@
     <channel>
         <title>Ara</title>
         <item>
+            <title>0.1.1</title>
+            <pubDate>Wed, 23 Dec 2026 18:55:37 +0100</pubDate>
+            <sparkle:version>261223.1854</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Ara 0.1.1
+
+A small release to check that Ara can update itself. Nothing else changes. Settings › About now says 0.1.1.
+]]></description>
+            <enclosure url="https://github.com/braga-felipe/ara-releases/releases/download/v0.1.1-261223.1854/Ara-0.1.1-261223.1854.zip" length="26266401" type="application/octet-stream" sparkle:edSignature="Zg8TM0ldW2yYMcz5hhX+vE9DvUixL1eX1oTyFuy7ZFt7ijnH8baPGveltfGIlNVJJVxLMBY8UoSVXzmjcHP3CQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/braga-felipe/ara-releases/releases/download/v0.1.1-261223.1854/Ara261223.1854-261223.1848.delta" sparkle:deltaFrom="261223.1848" length="26518" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="INjG53/S+MwcOKj8ozw8UiCQCfs8tJao09e+zaXXByM3fu0QF8U7abMGDR3BenN3tZHyNcdhnNlWYp2iupBWBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Wed, 23 Dec 2026 18:48:49 +0100</pubDate>
             <sparkle:version>261223.1848</sparkle:version>
