@@ -1,6 +1,14 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-  <channel>
-    <title>Ara</title>
-  </channel>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Ara</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Wed, 23 Dec 2026 18:48:49 +0100</pubDate>
+            <sparkle:version>261223.1848</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/braga-felipe/ara-releases/releases/download/v0.1.0-261223.1848/Ara-0.1.0-261223.1848.zip" length="26266365" type="application/octet-stream" sparkle:edSignature="UnZDHSpbw6yejCj9fbir/RrW34ipdY3PF1VBoJXPm8FoOyGiS0m0E0TYAU1F3n5/qPEEGAcQbnItiHlHaKHjCQ=="/>
+        </item>
+    </channel>
 </rss>
