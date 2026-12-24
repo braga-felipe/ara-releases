@@ -3,6 +3,34 @@
     <channel>
         <title>Ara</title>
         <item>
+            <title>0.1.3</title>
+            <pubDate>Thu, 24 Dec 2026 22:43:01 +0100</pubDate>
+            <sparkle:version>261224.2241</sparkle:version>
+            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Ara 0.1.3
+
+**New**
+- Events can belong to a Space. Choose it in the event's details, or give a whole calendar a Space in Settings › Events that ring.
+- Each Space's page shows its events, by day, week or month.
+- Anything you make from a Space's page starts in that Space.
+- Check for Updates… is also in the Ara menu and in Settings › About, and the sidebar tells you when an update is ready.
+
+**Better**
+- Tasks and Goals under a Goal take its Space. If one is already in another Space, Ara asks first. The first time you open this version, open ones without a Space take their Goal's.
+- In the Timeline's Calendar view, the Tasks above the hours sit in a box of their own, clearly apart from the calendar.
+- Events you marked Done or Skipped stay marked for a year.
+
+If you use Ara on your iPhone too, update both, so your Spaces stay the same on each.
+]]></description>
+            <enclosure url="https://github.com/braga-felipe/ara-releases/releases/download/v0.1.3-261224.2241/Ara-0.1.3-261224.2241.zip" length="27047517" type="application/octet-stream" sparkle:edSignature="08OBHJmCBnXhkfivNxHcx9idI+uB/Q6RTyXm31gXwhZgYCLnqQTuPB6FSA5RuO0zWA+TH/oDMh1qzuT8MMawCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/braga-felipe/ara-releases/releases/download/v0.1.3-261224.2241/Ara261224.2241-261223.2335.delta" sparkle:deltaFrom="261223.2335" length="5832594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="as+rU7Mog/WojDGbQTJ7sDbpDmBxq9u0a3AkKQFpmDrfimdE4qaqXIxbdFA5juJrHOgq1Enc7w6pT25/bRJFCA=="/>
+                <enclosure url="https://github.com/braga-felipe/ara-releases/releases/download/v0.1.3-261224.2241/Ara261224.2241-261223.1854.delta" sparkle:deltaFrom="261223.1854" length="6728318" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZLyhDr3KX4jErG0KVh+1eddkWbCjHDrE2ZpY7tMN/83nIHC1JNpWW9XCLo+a4Z484HiWljkX2xKUX7ZyFBrWAg=="/>
+                <enclosure url="https://github.com/braga-felipe/ara-releases/releases/download/v0.1.3-261224.2241/Ara261224.2241-261223.1848.delta" sparkle:deltaFrom="261223.1848" length="6731850" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DXO8XWGeI2NXVQ27O6EvHjcUp2PhpbdvX6MybeN0w/Uw7Hnj6pnBkvXiTRBaP0oE5KR4dQc9XFGWRVWB2O+oDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.2</title>
             <pubDate>Wed, 23 Dec 2026 23:37:21 +0100</pubDate>
             <sparkle:version>261223.2335</sparkle:version>
@@ -46,14 +74,6 @@ A small release to check that Ara can update itself. Nothing else changes. Setti
             <sparkle:deltas>
                 <enclosure url="https://github.com/braga-felipe/ara-releases/releases/download/v0.1.1-261223.1854/Ara261223.1854-261223.1848.delta" sparkle:deltaFrom="261223.1848" length="26518" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="INjG53/S+MwcOKj8ozw8UiCQCfs8tJao09e+zaXXByM3fu0QF8U7abMGDR3BenN3tZHyNcdhnNlWYp2iupBWBg=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Wed, 23 Dec 2026 18:48:49 +0100</pubDate>
-            <sparkle:version>261223.1848</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/braga-felipe/ara-releases/releases/download/v0.1.0-261223.1848/Ara-0.1.0-261223.1848.zip" length="26266365" type="application/octet-stream" sparkle:edSignature="UnZDHSpbw6yejCj9fbir/RrW34ipdY3PF1VBoJXPm8FoOyGiS0m0E0TYAU1F3n5/qPEEGAcQbnItiHlHaKHjCQ=="/>
         </item>
     </channel>
 </rss>
